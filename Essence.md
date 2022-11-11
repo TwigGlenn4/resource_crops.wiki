@@ -1,8 +1,8 @@
 # Collecting Essence
 ## Mining Essence
-Essence is the core of this mod. Collect your first Essence Dust by mining Essence Ore, which is found between y values of -5 and -5000 and drops.
+Essence is the core of this mod. Collect your first [[/Images/essence_dust.png]]Essence Dust by mining [[/Images/essence_ore.png]]Essence Ore, which is found between y values of -5 and -5000 and drops.
 ## Growing Essence
-Once you've collected some essence dust, essence can be grown from Essence Seeds. See Refining Essence for crafting Weak Essence\
+Once you've collected some essence dust, essence can be grown from [[/Images/essence_seed.png]]Essence Seeds. See Refining Essence for crafting Weak Essence\
 [[/Images/Craft_Essence_Seed.png]]
 
 # Refining Essence
